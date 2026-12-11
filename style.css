@@ -1,0 +1,103 @@
+/*
+  File: style.css
+  Author: Arodi Kapuadi
+  Course: CSC372 - Web Development
+  Description: Shared stylesheet for the Community Event Guide
+               (index.html and event.html).
+*/
+
+/* ---------- Page text ---------- */
+body {
+    background-color: white;
+    color: #404040;
+    font-size: 11pt;
+    font-family: Georgia, Garamond, serif;
+    margin: 0 auto;
+    max-width: 850px;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+/* ---------- Headings ---------- */
+/* Every heading is underlined and uses the same accent color */
+h1, h2, h3, h4, h5, h6 {
+    color: #A4A400;
+    text-decoration: underline;
+}
+
+/* Main heading */
+h1 {
+    font-size: 22pt;
+    font-weight: bold;
+}
+
+/* Subheadings */
+h2, h3, h4, h5, h6 {
+    font-size: 18pt;
+    font-weight: normal;
+}
+
+/* ---------- Links and navigation ---------- */
+a {
+    color: #404040;
+}
+
+a:hover {
+    color: #A4A400;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin-right: 15px;
+}
+
+/* ---------- Images ---------- */
+.main-image {
+    display: block;
+    max-width: 100%;
+    width: 450px;
+    height: auto;
+    margin: 10px 0;
+}
+
+/* ---------- Attendee testimonial (Feature 1) ---------- */
+blockquote {
+    font-style: italic;
+    background-color: #FFFFA8;
+    margin-left: 40px;
+    padding: 10px 15px;
+}
+
+/* ---------- Custom list marker (Option 3) ---------- */
+/* list-style-image cannot be resized, so the map-marker
+   image is drawn as a small background on each list item */
+.tips-list {
+    list-style: none;
+    padding-left: 10px;
+}
+
+.tips-list li {
+    background-image: url("images/map-marker.png");
+    background-repeat: no-repeat;
+    background-size: 16px 16px;
+    background-position: 0 3px;
+    padding-left: 26px;
+    margin-bottom: 6px;
+}
+
+/* ---------- Tooltips (Option 4) ---------- */
+.activity {
+    border-bottom: 1px dotted #404040;
+    cursor: help;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    margin-top: 30px;
+    font-size: 9pt;
+}
